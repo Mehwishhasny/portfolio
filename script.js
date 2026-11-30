@@ -81,7 +81,7 @@ const projects = [
     "EDUCATION / MOBILE PROTOTYPE",
     "A teacher resource discovery and flashcard creation app with locally saved resources.",
     ["Expo", "React Native"],
-    "",
+    "https://teacherhub-lovat.vercel.app/",
     "#e5e3c9",
     "#5a5d39",
     "images/teacherhub.png",
