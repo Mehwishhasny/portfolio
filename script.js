@@ -10,6 +10,17 @@ const CONTACT_EMAIL = CONTACT.email.trim();
 
 const projects = [
   [
+  "Web Motion",
+  "web",
+  "INTERACTIVE / CREATIVE WEBSITE",
+  "A modern interactive website featuring immersive visual experiences, smooth animations, dynamic transitions and engaging motion-based interactions.",
+  ["HTML", "CSS", "JavaScript"],
+  "https://websitemotions.vercel.app/",
+  "#e5e3e0",
+  "#292929",
+  "images/motion09.png",
+],
+  [
     "Real Estate",
     "web",
     "REAL ESTATE / WEBSITE",
