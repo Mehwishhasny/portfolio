@@ -54,6 +54,17 @@ const projects = [
     "images/aiz.png",
   ],
   [
+  "CACAO",
+  "web",
+  "ECOMMERCE / INTERACTIVE CONCEPT",
+  "A contemporary chocolate storefront featuring immersive animations, festive collections, personalized gift boxes, interactive product reveals and a simulated shopping experience.",
+  ["HTML", "CSS", "JavaScript"],
+  "https://cacaochocolate.vercel.app/",
+  "#F7E65A",
+  "#243EB8",
+  "images/cacao.png",
+],
+  [
     "MailPilot Pro",
     "app",
     "EMAIL / WEB APPLICATION",
