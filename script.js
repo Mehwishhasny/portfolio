@@ -54,6 +54,17 @@ const projects = [
     "images/aiz.png",
   ],
   [
+  "TryOn AI",
+  "app",
+  "AI / VIRTUAL TRY-ON",
+  "An interactive virtual try-on experience that allows users to preview eyewear, earrings and necklaces using real-time face tracking and explore personalized styling suggestions.",
+  ["HTML", "CSS", "JavaScript", "MediaPipe"],
+  "https://tryonai-six.vercel.app/",
+  "#e8e2ed",
+  "#51435f",
+  "images/tryon-ai.png",
+],
+  [
   "CACAO",
   "web",
   "ECOMMERCE / INTERACTIVE CONCEPT",
